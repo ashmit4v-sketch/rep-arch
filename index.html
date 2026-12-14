@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashmit V | Front-End Developer &amp; Accessibility Portfolio</title>
+  <meta name="description" content="Personal portfolio of Ashmit V, a front-end web developer focused on semantic HTML5 structure, WCAG accessibility, and SEO-friendly web interfaces.">
+  <meta name="author" content="Ashmit V">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Ashmit V | Front-End Developer Portfolio">
+  <meta property="og:description" content="Explore semantic HTML5, WCAG-compliant projects and get in touch with Ashmit V.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Ashmit V portfolio home">Ashmit V</a>
+      <div class="header-controls">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
+          <svg class="theme-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <span data-theme-label>Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <section class="section hero" aria-labelledby="hero-heading">
+        <div>
+          <p class="hero-eyebrow">Web Development Portfolio</p>
+          <h1 id="hero-heading">Building <span class="text-gradient">Inclusive, Semantic</span> &amp; Responsive Web Experiences</h1>
+          <p class="hero-lead">
+            Hello, I am <strong>Ashmit V</strong>, a front-end developer dedicated to clean HTML5 document structure,
+            modern CSS3 layouts, WCAG 2.1 accessibility standards, and search-engine-friendly design.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">Browse Featured Projects</a>
+            <a href="contact.html" class="btn btn-secondary">Send a Message</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Key portfolio engineering highlights">
+            <li class="hero-highlight-item">
+              <span class="hero-highlight-value">100 / 100</span>
+              <span class="hero-highlight-label">Accessibility &amp; SEO Focus</span>
+            </li>
+            <li class="hero-highlight-item">
+              <span class="hero-highlight-value">Grid &amp; Flex</span>
+              <span class="hero-highlight-label">Mobile-First Architecture</span>
+            </li>
+            <li class="hero-highlight-item">
+              <span class="hero-highlight-value">Light / Dark</span>
+              <span class="hero-highlight-label">Dynamic CSS Variables</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/avatar.svg" alt="Stylized portrait illustration of Ashmit V" width="200" height="200">
+          <figcaption>Ashmit V — Front-End Developer</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" aria-labelledby="skills-heading">
+        <div class="section-header">
+          <p class="section-kicker">Architecture &amp; Craft</p>
+          <h2 id="skills-heading">Core Technical Focus</h2>
+        </div>
+        <div class="card-grid card-grid-3">
+          <article class="card card-accent">
+            <span class="card-badge">Structure</span>
+            <h3>Semantic HTML5</h3>
+            <p>
+              Structuring documents with meaningful landmarks like header, nav, main, article, section, and footer
+              so browsers and assistive technologies understand every part of the page.
+            </p>
+          </article>
+          <article class="card card-accent">
+            <span class="card-badge">Layout</span>
+            <h3>Responsive CSS3 &amp; Theming</h3>
+            <p>
+              Combining CSS Grid for two-dimensional page architecture, Flexbox for component alignment, mobile-first
+              media queries, and custom CSS variables for dynamic light/dark themes.
+            </p>
+          </article>
+          <article class="card card-accent">
+            <span class="card-badge">Quality</span>
+            <h3>Accessibility &amp; SEO</h3>
+            <p>
+              Implementing keyboard-friendly tab navigation, clear focus indicators, high color contrast, and
+              meaningful metadata for screen readers and Lighthouse audits.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-heading">
+        <div class="section-header">
+          <p class="section-kicker">Case Studies</p>
+          <h2 id="featured-heading">Highlighted Work</h2>
+        </div>
+        <div class="card-grid card-grid-2">
+          <article class="card">
+            <figure>
+              <img src="assets/project-1.svg" alt="Dashboard showing 100 scores for Accessibility and SEO audits" width="600" height="340">
+              <figcaption>Lighthouse audit metrics dashboard</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Semantic Web Audit Template</h3>
+              <p>
+                A lightweight HTML5 starter architecture designed to achieve 100/100 scores in Lighthouse
+                Accessibility and SEO audits out of the box.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in Semantic Web Audit Template">
+                <li class="tag">HTML5</li>
+                <li class="tag">ARIA</li>
+                <li class="tag">WCAG 2.1</li>
+              </ul>
+              <p class="card-footer"><a class="card-link" href="projects.html#project-audit">Inspect Semantic Web Audit details &rarr;</a></p>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="assets/project-2.svg" alt="Grid wireframe of the Accessible Community Library Catalog interface" width="600" height="340">
+              <figcaption>Community library catalog layout</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>Community Library Catalog</h3>
+              <p>
+                A multi-page catalog interface built with keyboard-navigable filters, clear landmarks, and high-contrast
+                typography for public reading rooms.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in Community Library Catalog">
+                <li class="tag">Semantic HTML</li>
+                <li class="tag">CSS Grid</li>
+                <li class="tag">SEO</li>
+              </ul>
+              <p class="card-footer"><a class="card-link" href="projects.html#project-library">Inspect Community Library Catalog details &rarr;</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <aside class="callout" aria-labelledby="availability-heading">
+        <h2 id="availability-heading">Internship &amp; Collaboration Availability</h2>
+        <p>
+          Currently available for front-end engineering internships and accessibility audits.
+          <a href="contact.html">Reach out via the accessible contact form</a> or review my background on the
+          <a href="about.html">About Ashmit V page</a>.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <time datetime="2026">2026</time> Ashmit V. Built with semantic HTML5.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

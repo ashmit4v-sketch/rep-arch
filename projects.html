@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Ashmit V Portfolio</title>
+  <meta name="description" content="Browse front-end web projects by Ashmit V showcasing semantic HTML5 structure, WAI-ARIA landmarks, keyboard navigation, and SEO best practices.">
+  <meta name="author" content="Ashmit V">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Projects | Ashmit V Portfolio">
+  <meta property="og:description" content="Case studies in semantic HTML5, WCAG accessibility, and search engine optimization.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Ashmit V portfolio home">Ashmit V</a>
+      <div class="header-controls">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
+          <svg class="theme-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <span data-theme-label>Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <section class="section" aria-labelledby="projects-heading">
+        <div class="section-header">
+          <p class="section-kicker">Portfolio Work</p>
+          <h1 id="projects-heading">Selected Projects</h1>
+        </div>
+        <p>
+          Each project below emphasizes clean semantic markup, responsive CSS3 architecture, keyboard-only usability,
+          and measurable Lighthouse Accessibility and SEO compliance.
+        </p>
+
+        <div class="card-grid projects-grid">
+          <article id="project-audit" class="card card-featured" aria-labelledby="proj-audit-title">
+            <figure>
+              <img src="assets/project-1.svg" alt="Preview of Semantic Web Audit Template displaying 100 Accessibility and 100 SEO scores" width="600" height="340">
+              <figcaption>Semantic Web Audit Template score overview</figcaption>
+            </figure>
+            <div class="card-body">
+              <span class="card-badge">Featured Case Study</span>
+              <h2 id="proj-audit-title">Semantic Web Audit Template</h2>
+              <p class="meta-line">Completed: <time datetime="2026-11">November 2026</time></p>
+              <p>
+                Built a reusable multi-page HTML5 boilerplate featuring skip links, unique landmark labels, strict
+                heading hierarchy, and complete Open Graph and meta description tags.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in Semantic Web Audit Template">
+                <li class="tag">HTML5</li>
+                <li class="tag">WAI-ARIA</li>
+                <li class="tag">SEO Meta Tags</li>
+              </ul>
+              <p class="card-footer"><a class="card-link" href="contact.html">Request a walkthrough of Semantic Web Audit Template &rarr;</a></p>
+            </div>
+          </article>
+
+          <article id="project-library" class="card" aria-labelledby="proj-library-title">
+            <figure>
+              <img src="assets/project-2.svg" alt="Preview of Accessible Community Library Catalog showing a three-column book card layout" width="600" height="340">
+              <figcaption>Accessible Community Library Catalog cards</figcaption>
+            </figure>
+            <div class="card-body">
+              <h2 id="proj-library-title">Community Library Catalog</h2>
+              <p class="meta-line">Completed: <time datetime="2026-09">September 2026</time></p>
+              <p>
+                Designed an accessible public catalog layout using semantic article cards, descriptive image alt text,
+                and high-contrast buttons sized for comfortable touch and keyboard interaction.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in Community Library Catalog">
+                <li class="tag">Semantic HTML</li>
+                <li class="tag">CSS Grid</li>
+                <li class="tag">WCAG AA</li>
+              </ul>
+              <p class="card-footer"><a class="card-link" href="contact.html">Inquire about Community Library Catalog &rarr;</a></p>
+            </div>
+          </article>
+
+          <article id="project-tracker" class="card" aria-labelledby="proj-tracker-title">
+            <figure>
+              <img src="assets/project-3.svg" alt="Wireframe of Keyboard-First Task Tracker showing highlighted focus outline on active task" width="600" height="340">
+              <figcaption>Keyboard-First Task Tracker focus state</figcaption>
+            </figure>
+            <div class="card-body">
+              <h2 id="proj-tracker-title">Keyboard-First Task Tracker</h2>
+              <p class="meta-line">Completed: <time datetime="2026-07">July 2026</time></p>
+              <p>
+                Created a distraction-free task interface engineered so every control, checkbox, and filter works smoothly
+                using only the Tab, Enter, and Space keys.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in Keyboard-First Task Tracker">
+                <li class="tag">Keyboard Nav</li>
+                <li class="tag">HTML Forms</li>
+                <li class="tag">Focus Management</li>
+              </ul>
+              <p class="card-footer"><a class="card-link" href="contact.html">Ask about Keyboard-First Task Tracker &rarr;</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <time datetime="2026">2026</time> Ashmit V. Built with semantic HTML5.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
